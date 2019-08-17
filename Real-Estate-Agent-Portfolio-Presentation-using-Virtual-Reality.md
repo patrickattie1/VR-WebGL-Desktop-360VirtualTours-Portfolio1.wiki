@@ -1,5 +1,7 @@
 This application was developed for the Sogebank to introduce the use of Virtual Reality (VR) to present the properties' portfolio of a real estate agent in Haiti.
 
+The 360 photos were taken with a Samsung Gear 360 camera.
+
 It was built for the following platforms:
 - Desktop (Windows 10)
 - WebGL

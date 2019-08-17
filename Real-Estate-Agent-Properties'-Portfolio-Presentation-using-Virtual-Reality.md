@@ -21,8 +21,6 @@ The version on this repository is Android-Samsung Gear ready.
 
 ![Running app 3](https://github.com/patrickattie1/VR-WebGL-Desktop-360VirtualTours-Portfolio1/blob/master/PhotosOfRunningApp/Capture3.PNG)
 
-![Running app 4](https://github.com/patrickattie1/VR-WebGL-Desktop-360VirtualTours-Portfolio1/blob/master/PhotosOfRunningApp/Capture4.PNG)
-
 ![Running app 5](https://github.com/patrickattie1/VR-WebGL-Desktop-360VirtualTours-Portfolio1/blob/master/PhotosOfRunningApp/Capture5.PNG)
 
 ![Running app 6](https://github.com/patrickattie1/VR-WebGL-Desktop-360VirtualTours-Portfolio1/blob/master/PhotosOfRunningApp/Capture6.PNG)

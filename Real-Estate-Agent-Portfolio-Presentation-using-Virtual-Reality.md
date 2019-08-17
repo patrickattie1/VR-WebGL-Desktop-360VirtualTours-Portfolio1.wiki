@@ -9,7 +9,7 @@ The WebGL version is visible at the following URL:
 https://patrickattie.itch.io/octopus
 (password = Octopus2018)
 
-The version on this repository is Android - Samsung Gear ready.
+The version on this repository is Android-Samsung Gear ready.
 
 ## **PHOTOS BELOW:**
 
